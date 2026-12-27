@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    @apply bg-slate-50 text-slate-800 font-sans;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold text-slate-800;
+}
+
+a {
+    @apply text-indigo-600 hover:text-indigo-500 transition-colors;
+}
+
+button {
+    @apply transition-all duration-200;
+}
+
+input, textarea {
+    @apply transition-all duration-200;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    @apply bg-slate-100;
+}
+
+::-webkit-scrollbar-thumb {
+    @apply bg-slate-300 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    @apply bg-slate-400;
+}

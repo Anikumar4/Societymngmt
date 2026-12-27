@@ -1,0 +1,90 @@
+{
+  "maintenanceInterest": {
+    "rate": 0.12,
+    "type": "simple",
+    "byLaw": 71
+  },
+  "transferPremium": {
+    "maxAmount": 25000,
+    "byLaw": 38
+  },
+  "expenditureLimit": {
+    "maxAmount": 100000,
+    "byLaw": 157
+  },
+  "gst": {
+    "rate": 0.18,
+    "threshold": 7500
+  },
+  "agmDeadline": "09-30",
+  "defaulterDays": 90,
+  "auditRegister": {
+    "oFormRectificationRequired": true
+  },
+  "complianceChecklist": [
+    {
+      "id": "agm",
+      "name": "Annual General Meeting (AGM)",
+      "description": "Conduct AGM as per Maharashtra bye-laws",
+      "deadline": "2026-09-30",
+      "recurrence": "annual",
+      "byLaw": 40
+    },
+    {
+      "id": "gbm",
+      "name": "General Body Meeting (GBM)",
+      "description": "Quarterly or as-needed GBM",
+      "deadline": null,
+      "recurrence": "quarterly",
+      "byLaw": 39
+    },
+    {
+      "id": "statutory_audit",
+      "name": "Statutory Audit",
+      "description": "Annual statutory audit filing",
+      "deadline": "2026-09-30",
+      "recurrence": "annual",
+      "byLaw": 96
+    },
+    {
+      "id": "financial_audit",
+      "name": "Financial Audit",
+      "description": "Annual financial statements audit",
+      "deadline": "2026-09-30",
+      "recurrence": "annual",
+      "byLaw": 96
+    },
+    {
+      "id": "tax_filings",
+      "name": "Tax Filings (GST/Income Tax)",
+      "description": "GST and Income Tax filings",
+      "deadline": "2027-03-31",
+      "recurrence": "annual",
+      "byLaw": null
+    },
+    {
+      "id": "building_maintenance",
+      "name": "Building Maintenance Records",
+      "description": "Monthly verification of maintenance records",
+      "deadline": "2026-05-18",
+      "recurrence": "monthly",
+      "byLaw": 43
+    },
+    {
+      "id": "insurance_renewal",
+      "name": "Insurance Renewal",
+      "description": "Annual insurance policy renewal",
+      "deadline": "2026-06-15",
+      "recurrence": "annual",
+      "byLaw": 44
+    },
+    {
+      "id": "bank_reconciliation",
+      "name": "Bank Reconciliation",
+      "description": "Monthly bank account reconciliation",
+      "deadline": "2026-05-05",
+      "recurrence": "monthly",
+      "byLaw": 95
+    }
+  ]
+}
